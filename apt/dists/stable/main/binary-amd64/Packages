@@ -1,14 +1,14 @@
 Package: gear
-Version: 0.1.15
+Version: 0.1.16
 Architecture: amd64
 Maintainer: cLLeB
-Installed-Size: 16968
+Installed-Size: 16974
 Depends: libwebkit2gtk-4.1-0, libgtk-3-0, libwebkit2gtk-4.1-0, libgtk-3-0
-Filename: pool/main/gear_0.1.15_amd64.deb
-Size: 9732288
-MD5sum: 8ca3580dd5de5b682780721965d8fea4
-SHA1: 24d22820404c3bd71fe7a556d3debbac8b4e51ef
-SHA256: c31440c495075b8a14e136a0f32b5962bd0dbb58e38be6787953354f28df1567
+Filename: pool/main/gear_0.1.16_amd64.deb
+Size: 9735328
+MD5sum: c267279e987b943e55fcb8f074b10e27
+SHA1: 4a72358f232f146bc1ccfc1a5d706a1d50c7c017
+SHA256: db4c383843a975effeada17ccd8bdc26162f0b5a15dfcbef6c7d2aa8df45051a
 Section: utils
 Priority: optional
 Description: AI-powered developer terminal
